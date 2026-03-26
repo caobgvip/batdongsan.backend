@@ -1,0 +1,16 @@
+{
+  "error": "Lỗi hệ thống",
+  "email": {
+    "exists": "Email đã tồn tại"
+  },
+  "phone-number": {
+    "exists": "Số điện thoại đã tồn tại"
+  },
+  "user": {
+    "not-found": "Không tìm thấy user",
+    "not-exists": "Người dùng không tồn tại"
+  },
+  "login-incorrect": "Thông tin đăng nhập không chính xác",
+  "refresh-token-invalid": "Refesh token không hợp lệ",
+  "password-incorrect": "Mật khẩu không đúng"
+}

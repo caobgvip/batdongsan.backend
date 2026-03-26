@@ -1,0 +1,16 @@
+{
+  "error": "Internal server error",
+  "email": {
+    "exists": "Email is exists"
+  },
+  "phone-number": {
+    "exists": "Phone number is exists"
+  },
+  "user": {
+    "not-found": "User is not found",
+    "not-exists": "User is not exists"
+  },
+  "login-incorrect": "Login information is incorrect",
+  "refresh-token-invalid": "Refesh token is invalid",
+  "password-incorrect": "Password is incorrect"
+}

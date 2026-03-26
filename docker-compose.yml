@@ -1,0 +1,18 @@
+version: "3.8"
+
+services:
+  batdongsan-backend:
+    image: batdongsan-backend
+    build: 
+      context: .
+      dockerfile: Dockerfile
+    restart: always
+    logging:
+      options:
+        max-size: 5m
+    ports:
+      - 56000:56000
+    environment:
+      - NODE_ENV=production
+    env_file:
+      - .env
